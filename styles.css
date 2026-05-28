@@ -1,2 +1,10 @@
+.box {
+	width : 300px ;
+	background-color : lightblue ;
+	padding : 50px ;
+	margin : 20px ;
+	border : 15px solid blue ;
+	
+}
 
 /* Your CSS Code here. */
